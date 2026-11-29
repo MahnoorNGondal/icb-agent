@@ -1,0 +1,7 @@
+data/
+*.h5ad
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.env
+bench/results/*.transcripts.json
