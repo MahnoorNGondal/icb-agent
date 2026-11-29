@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icb-agent"
+version = "0.1.0"
+description = "MCP server and benchmark that let LLM agents query harmonized immune checkpoint blockade single-cell cohorts"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Mahnoor Naseer Gondal"}]
+requires-python = ">=3.10"
+dependencies = ["anndata>=0.10", "numpy", "pandas", "pyarrow", "scipy", "mcp>=1.2"]
+
+[project.optional-dependencies]
+eval = ["anthropic>=0.40"]
+dev = ["pytest"]
+
+[project.scripts]
+icb-agent-build = "icb_agent.data:main"
+icb-agent-server = "icb_agent.server:main"
+icb-bench = "icb_agent.bench:main"
+
+[tool.setuptools]
+packages = ["icb_agent"]
