@@ -1,10 +1,6 @@
 """ICB-Bench: tasks that test whether an LLM agent can answer questions about immunotherapy
 response from real single-cell data, using the icb-agent tools.
 
-Gold answers are never hard-coded: `build` computes them from the data, so they always
-match the atlas version you downloaded. Task wording and design are reviewed by the
-author (a domain expert); see README "Benchmark design".
-
 Categories
   lookup      navigate the atlas (counts, studies, treatments)
   aggregate   combine information across donors or studies
